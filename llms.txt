@@ -1,0 +1,12 @@
+# Mark Robert Apoya
+
+> Web developer in Iloilo, Philippines with SEO and AI visibility experience. BS Information Technology (major: Web and Mobile Dev), Northern Iloilo State University, Magna Cum Laude, 2026. Freelance web developer since 2023. Open to remote, hybrid and onsite work.
+
+## Pages
+- [Home](https://markrobertapoya.github.io/): Summary, selected projects, experience and skills
+- [About](https://markrobertapoya.github.io/about.html): Background and how I work
+- [Services](https://markrobertapoya.github.io/services.html): Website building, SEO support, content updates, technical assistance
+- [Skills](https://markrobertapoya.github.io/skills.html): PHP, MySQL, JavaScript, React, Node.js, on-page SEO, AI visibility
+- [Projects](https://markrobertapoya.github.io/projects.html): Career Recommendation System, Biodiversity Database, E-Commerce Platform, Task Manager
+- [FAQ](https://markrobertapoya.github.io/faq.html): Roles, availability and work setup
+- [Contact](https://markrobertapoya.github.io/contact.html): Email markrobertapoya@gmail.com, LinkedIn: https://www.linkedin.com/in/mark-robert-apoya-65a907414/
