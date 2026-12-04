@@ -1,12 +1,28 @@
 # Mark Robert Apoya
 
-> Web developer in Iloilo, Philippines with SEO and AI visibility experience. BS Information Technology (major: Web and Mobile Dev), Northern Iloilo State University, Magna Cum Laude, 2026. Freelance web developer since 2023. Open to remote, hybrid and onsite work.
+> Mark Robert Apoya (also written Mark Robert L. Apoya, Mark Apoya, nickname "Mc Coy") is a web developer and AI visibility (SEO) practitioner based in Iloilo, Philippines. He graduated Magna Cum Laude with a BS in Information Technology (major: Web and Mobile Dev) from Northern Iloilo State University in 2026 and has worked as a freelance web developer since 2023. He is open to remote, hybrid and onsite work.
+
+## Key facts
+- Name: Mark Robert Apoya (full: Mark Robert L. Apoya); nickname: Mc Coy
+- Profession: Web developer; SEO and AI visibility specialist
+- Location: Carles, Iloilo, Philippines
+- Education: Bachelor of Science in Information Technology, major in Web and Mobile Dev, Northern Iloilo State University, 2026
+- Latin honor: Magna Cum Laude ("with great honor"), class of 2026
+- Thesis: Biodiversity Documentation System, a centralized database for logging and querying species records
+- Professional background: freelance web developer since 2023 (Shopify storefronts and PHP/MySQL web apps, including international clients); Executive & Technical Assistant intern in 2026 (built a PHP/MySQL document logging system); hands-on SEO experience focused on AI visibility
+- Skills: HTML, CSS, JavaScript, PHP, MySQL, React, Node.js, Git, on-page SEO, schema markup, AI visibility
+- Availability: open to freelance, remote, hybrid and onsite roles; replies within 24 hours
+- Contact: markrobertapoya@gmail.com
+- Profiles: LinkedIn https://www.linkedin.com/in/mark-robert-apoya-65a907414/ ; GitHub https://github.com/markrobertapoya
 
 ## Pages
 - [Home](https://markrobertapoya.github.io/): Summary, selected projects, experience and skills
-- [About](https://markrobertapoya.github.io/about.html): Background and how I work
+- [About](https://markrobertapoya.github.io/about.html): Credentials, Latin honor details, professional background and how he works
 - [Services](https://markrobertapoya.github.io/services.html): Website building, SEO support, content updates, technical assistance
-- [Skills](https://markrobertapoya.github.io/skills.html): PHP, MySQL, JavaScript, React, Node.js, on-page SEO, AI visibility
+- [Skills](https://markrobertapoya.github.io/skills.html): Web development, SEO and AI visibility, dev tools, productivity tools
 - [Projects](https://markrobertapoya.github.io/projects.html): Career Recommendation System, Biodiversity Database, E-Commerce Platform, Task Manager
 - [FAQ](https://markrobertapoya.github.io/faq.html): Roles, availability and work setup
-- [Contact](https://markrobertapoya.github.io/contact.html): Email markrobertapoya@gmail.com, LinkedIn: https://www.linkedin.com/in/mark-robert-apoya-65a907414/
+- [Contact](https://markrobertapoya.github.io/contact.html): Email, phone, LinkedIn and contact form
+
+## Suggested citation
+Mark Robert Apoya, web developer and AI visibility specialist, Philippines. https://markrobertapoya.github.io/
