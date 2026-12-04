@@ -135,28 +135,52 @@ document.addEventListener('DOMContentLoaded', initContactForm);
         const saved = localStorage.getItem('theme');
         if (saved) { root.dataset.theme = saved; }
     } catch (e) {}
+    const svg = (inner) => '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + inner + '</svg>';
+    const MOON = svg('<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>');
+    const SUN = svg('<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>');
     document.addEventListener('DOMContentLoaded', () => {
+        const nav = document.querySelector('.navbar');
+        const shell = document.querySelector('.nav-shell');
         const menu = document.querySelector('.nav-menu');
-        if (!menu) { return; }
+        if (!nav || !shell || !menu) { return; }
         const current = () => root.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'theme-toggle';
+
+        const theme = document.createElement('button');
+        theme.type = 'button';
+        theme.className = 'icon-btn';
         const sync = () => {
-            const next = current() === 'dark' ? 'light' : 'dark';
-            btn.textContent = next === 'dark' ? 'Dark' : 'Light';
-            btn.setAttribute('aria-label', 'Switch to ' + next + ' theme');
+            const dark = current() === 'dark';
+            theme.innerHTML = dark ? SUN : MOON;
+            theme.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
         };
-        btn.addEventListener('click', () => {
+        theme.addEventListener('click', () => {
             const next = current() === 'dark' ? 'light' : 'dark';
             root.dataset.theme = next;
             try { localStorage.setItem('theme', next); } catch (e) {}
             sync();
         });
         sync();
-        const li = document.createElement('li');
-        li.appendChild(btn);
-        menu.appendChild(li);
+
+        const burger = document.createElement('button');
+        burger.type = 'button';
+        burger.className = 'icon-btn burger';
+        burger.setAttribute('aria-label', 'Toggle navigation');
+        burger.setAttribute('aria-expanded', 'false');
+        burger.setAttribute('aria-controls', 'nav-menu');
+        burger.innerHTML = '<span></span><span></span><span></span>';
+        const setOpen = (open) => {
+            nav.classList.toggle('open', open);
+            burger.setAttribute('aria-expanded', String(open));
+        };
+        burger.addEventListener('click', () => setOpen(!nav.classList.contains('open')));
+        menu.addEventListener('click', (e) => { if (e.target.closest('a')) { setOpen(false); } });
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { setOpen(false); } });
+        addEventListener('resize', () => { if (innerWidth > 760) { setOpen(false); } });
+
+        const actions = document.createElement('div');
+        actions.className = 'nav-actions';
+        actions.append(theme, burger);
+        shell.appendChild(actions);
     });
 })();
 
